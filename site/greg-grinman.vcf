@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Grinman;Greg;;;
+FN:Greg Grinman
+ORG:Sharpcom
+TITLE:Fractional CMO, Marketing and AI Consultant
+EMAIL;TYPE=WORK:greg@sharpcom.net
+URL:https://sharpcom.net
+URL:https://www.linkedin.com/in/greggrinman/
+ADR;TYPE=WORK:;;;Brooklyn;NY;;USA
+END:VCARD
