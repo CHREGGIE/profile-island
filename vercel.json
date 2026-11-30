@@ -10,6 +10,11 @@
       "permanent": false
     },
     {
+      "source": "/c/demo",
+      "destination": "/greg-grinman",
+      "permanent": false
+    },
+    {
       "source": "/greg-grinman.vcf",
       "destination": "/greg-grinman/greg-grinman.vcf",
       "permanent": true
