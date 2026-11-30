@@ -1,4 +1,11 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/c/card", "destination": "/", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)\\.vcf",
