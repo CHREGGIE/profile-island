@@ -4,14 +4,34 @@
   "outputDirectory": "site",
   "cleanUrls": true,
   "redirects": [
-    { "source": "/c/card", "destination": "/", "permanent": false }
+    {
+      "source": "/c/card",
+      "destination": "/greg-grinman",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "/greg-grinman",
+      "permanent": false
+    },
+    {
+      "source": "/greg-grinman.vcf",
+      "destination": "/greg-grinman/greg-grinman.vcf",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)\\.vcf",
       "headers": [
-        { "key": "Content-Type", "value": "text/vcard; charset=utf-8" },
-        { "key": "Content-Disposition", "value": "inline; filename=\"greg-grinman.vcf\"" }
+        {
+          "key": "Content-Type",
+          "value": "text/vcard; charset=utf-8"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"greg-grinman.vcf\""
+        }
       ]
     }
   ]
