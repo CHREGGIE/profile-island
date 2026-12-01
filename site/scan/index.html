@@ -11,6 +11,7 @@
 <title>Scan a contact · Profile Island</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/scan/manifest.webmanifest">
 <style>
 :root {
   --ground: #F1F6F5; --tint: #E2ECEA; --ink: #0F2A3D; --soft: #2C4558; --muted: #4A6072;
@@ -304,7 +305,7 @@ ul.recent .pending { color: var(--accent); font-weight: 600; }
     navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1280 } }, audio: false }).then(function (s) {
       stream = s; video.srcObject = s; return video.play();
     }).then(function () { $('cam-msg').textContent = 'Looking for a QR code…'; scanning = true; tick(); })
-      .catch(function () { $('cam-msg').textContent = 'Camera blocked. Allow camera access for this site in Settings, or use Type in.'; });
+      .catch(function () { $('cam-msg').textContent = 'Camera blocked. Tap the lock icon next to the address and allow Camera, or use Type in.'; });
   }
   function tick() {
     if (!scanning) return;
