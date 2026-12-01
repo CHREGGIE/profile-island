@@ -33,6 +33,27 @@
           "value": "inline; filename=\"greg-grinman.vcf\""
         }
       ]
+    },
+    {
+      "source": "/scan(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self)"
+        }
+      ]
     }
   ]
 }
